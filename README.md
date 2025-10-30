@@ -6,7 +6,7 @@ It helps users visualize, explore, and analyze JSON data in a structured and col
 🌐 Live Demo
 
 🔗 View Live Demo
- (Add your deployed URL here once hosted on Netlify, Vercel, or GitHub Pages)
+https://json-tree-visualizer-santosh.netlify.app/
 
 
 ✨ Key Features
@@ -50,8 +50,8 @@ Follow these simple steps to run the project locally:
 
 Clone the repository
 
-git clone https://github.com/<your-username>/json-tree-visualizer.git
-cd json-tree-visualizer
+https://github.com/Santosh-KumarSahoo/JSON-Tree-Visualizer.git
+cd JSON Tree Visualizer
 
 
 Install dependencies
